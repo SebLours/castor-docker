@@ -9,6 +9,7 @@
 * `GoService` has the `test`, `go` and `bash` tasks of `RustService`.
 * `RustService::withNightlyFormatter()`, like on `RustBuilder`: its `qa:fmt` task runs the nightly rustfmt.
 * `HttpRoutedServiceInterface`, for a service routed over HTTP: a Mercure hub allows its pages and a redirection.io agent reaches its port, whatever class it is.
+* The [`generate_compose_files`](configuration.md#using-another-docker-stack) context variable: set to `false`, the plugin writes no `compose.yaml`, `compose.generated.yaml`, `compose.override.yaml` nor bind-mounted directory, for a project whose containers come from another Docker stack. The services still bring their tasks; the tasks running the plugin's stack stop with an error.
 
 ### Changed
 
